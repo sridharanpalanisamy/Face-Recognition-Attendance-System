@@ -2,6 +2,10 @@
 
 This is a simple real-time **Face Recognition Attendance System** built using Python, OpenCV, and the face recognition library.
 
+## 🌐 Live Demo
+
+[Open the Face Recognition Attendance System](https://hhggpqgfksdbcqgx4soabe.streamlit.app/)
+
 ## 📌 Features
 
 - Detects and recognizes known faces from webcam
@@ -27,13 +31,14 @@ known face images (e.g., sridhar.jpg)
 
 ### 1. Install Dependencies
 
+```bash
 pip install opencv-python face-recognition numpy
-
 ```
 
-> **Note:**
-You may also need to install `dlib` which is required by `face_recognition`. Use:
+> **Note:**  
+> You may also need to install `dlib` which is required by `face_recognition`. Use:
 
+```bash
 pip install dlib
 ```
 
@@ -48,15 +53,18 @@ known_faces/
 ```
 
 ### 3. Run the Program
+
+```bash
 python attendance.py
 ```
+
 - The webcam will open and start detecting faces.
 
 - If a known face is detected, it will be marked in `attendance.csv` with the current time.
 
 ## 📁 Sample Output
 
-```
+```csv
 Name,Time
 
 SRIDHAR,13:05:22
@@ -72,4 +80,5 @@ JOHN_DOE,13:06:01
 - Display real-time analytics
 
 ---
+
 Built for educational purposes.
